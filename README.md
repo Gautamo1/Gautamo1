@@ -2,6 +2,8 @@
 
 Computer Science student building AI systems, backend services, and full-stack web apps.
 
+**Portfolio:** [gautamo1.github.io](https://gautamo1.github.io) — case studies, architecture diagrams, testing evidence, and honest limitations for every project below.
+
 **Focus:** retrieval and NLP · APIs and data modelling · typed front-ends · agent workflows
 
 ## Projects
@@ -23,6 +25,6 @@ Computer Science student building AI systems, backend services, and full-stack w
 
 ## Contact
 
-kumargautam802108@gmail.com · [GitHub](https://github.com/Gautamo1)
+kumargautam802108@gmail.com · [GitHub](https://github.com/Gautamo1) · [LinkedIn](https://linkedin.com/in/dev-gautamkumar)
 
 *Projects are local demos. Each repository README documents its scope and verification details.*
