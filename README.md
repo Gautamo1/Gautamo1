@@ -1,30 +1,28 @@
-# Gautam Kumar
+![Gautam Kumar — AI engineering, backend systems, full-stack development](./assets/banner.svg)
 
-Computer Science student building AI systems, backend services, and full-stack web apps.
+I'm a Computer Science student at Chandigarh University (2023–2027) building intelligent systems and reliable software that solve practical problems: RAG pipelines, bounded LLM agents, and typed full-stack applications.
 
-**Portfolio:** [gautamo1.github.io](https://gautamo1.github.io) — case studies, architecture diagrams, testing evidence, and honest limitations for every project below.
+**Portfolio:** [gautamo1.github.io](https://gautamo1.github.io) — case studies, architecture diagrams, testing evidence, and honest limitations for everything below.
 
-**Focus:** retrieval and NLP · APIs and data modelling · typed front-ends · agent workflows
+## Selected work
 
-## Projects
-
-| Project | What it does | Stack |
+| [**SignalDesk**](https://github.com/Gautamo1/signaldesk)<br/>Research ops console: sources, findings inbox, structured briefs | [**ElectroHub**](https://github.com/Gautamo1/electrohub)<br/>Electronics discovery: search, filters, side-by-side comparison | [**Claim Verifier**](https://github.com/Gautamo1/Real-Time-Evidence-Based-Claim-Verification-Using-NLP-and-Live-Web-Retrieval)<br/>Live-evidence fact checking: retrieval, semantic filter, NLI verdicts |
 |---|---|---|
-| [SignalDesk](https://github.com/Gautamo1/signaldesk) | Research-operations console: sources, findings inbox, projects, structured briefs | React 19 · TypeScript · Express · PostgreSQL |
-| [Policy RAG](https://github.com/Gautamo1/rag_pipeline) | RAG over policy documents: embeddings, hybrid retrieval, answer generation | FastAPI · BGE · FAISS · React |
-| [Autonomous Software Agent](https://github.com/Gautamo1/autonomous-software-agent) | Coding agent with MCP tools and an approval gate for mutating actions | Python · LangGraph · MCP · Ollama |
-| [Car Dealership Inventory](https://github.com/Gautamo1/car-dealership) | Inventory and purchases with JWT auth and role-based access | FastAPI · SQLAlchemy · React |
-| [Claim Verifier](https://github.com/Gautamo1/Real-Time-Evidence-Based-Claim-Verification-Using-NLP-and-Live-Web-Retrieval) | Claim checking from live evidence: retrieval, semantic filtering, NLI verdicts | Python · DistilBERT · Sentence-BERT · Streamlit |
-| [Multi-Agent Article Generator](https://github.com/Gautamo1/multi-agent) | Manager, researcher, writer, reviewer, and editor agents producing articles | Python · LangGraph · Ollama · Serper |
-| [ElectroHub](https://github.com/Gautamo1/electrohub) | Electronics discovery: search, filters, and side-by-side comparison | React · Vite · Express · PostgreSQL |
+| <img src="https://raw.githubusercontent.com/Gautamo1/Gautamo1.github.io/main/public/images/signaldesk.webp" alt="SignalDesk command center dashboard" width="100%"> | <img src="https://raw.githubusercontent.com/Gautamo1/Gautamo1.github.io/main/public/images/electrohub.webp" alt="ElectroHub home page with device search and categories" width="100%"> | <img src="https://raw.githubusercontent.com/Gautamo1/Gautamo1.github.io/main/public/images/claim-verifier.webp" alt="Model comparison chart for the claim verification NLI models" width="100%"> |
 
-## Other work
+Also in the public portfolio:
 
-- **Hospital Billing System** (C11) — billing and records system with a clean `-Wall -Wextra -Werror` build.
-- **Maze Solver** (Java/Swing) — BFS/DFS shortest-path visualiser.
+- [**Policy RAG**](https://github.com/Gautamo1/rag_pipeline) — FastAPI RAG over policy documents: BGE embeddings, FAISS hybrid retrieval, SSRF-guarded ingestion.
+- [**Autonomous Software Agent**](https://github.com/Gautamo1/autonomous-software-agent) — LangGraph coding agent with MCP tools and a fail-closed approval gate.
+- [**Multi-Agent Article Generator**](https://github.com/Gautamo1/multi-agent) — LangGraph editorial workflow with capped review loops.
+- [**Car Dealership Inventory**](https://github.com/Gautamo1/car-dealership) — FastAPI + React inventory system with JWT auth and role-based access.
 
-## Contact
+## Stack
 
-kumargautam802108@gmail.com · [GitHub](https://github.com/Gautamo1) · [LinkedIn](https://linkedin.com/in/dev-gautamkumar)
+`Python` `FastAPI` `TypeScript` `React` `LangGraph` `FAISS` `PostgreSQL` `Express` `Tailwind CSS` `Ollama` `MCP`
 
-*Projects are local demos. Each repository README documents its scope and verification details.*
+## Elsewhere
+
+[Portfolio](https://gautamo1.github.io) · [LinkedIn](https://linkedin.com/in/dev-gautamkumar) · [Email](mailto:kumargautam802108@gmail.com)
+
+*Every project is a local demo with CI on its default branch. Each repository README states its scope, what is verified, and what is not.*
