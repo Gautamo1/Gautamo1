@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Gautam Kumar — AI engineering, backend systems, full-stack development">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1c1917" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="#131110"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <g stroke="#3a342e" stroke-width="1.5">
+    <line x1="860" y1="90" x2="990" y2="90"/>
+    <line x1="990" y1="90" x2="1060" y2="180"/>
+    <line x1="860" y1="90" x2="930" y2="180"/>
+    <line x1="930" y1="180" x2="1060" y2="180"/>
+    <line x1="930" y1="180" x2="990" y2="260"/>
+    <line x1="1060" y1="180" x2="990" y2="260"/>
+  </g>
+  <g fill="#201c19" stroke="#e3a43c" stroke-width="2">
+    <rect x="838" y="72" width="44" height="36" rx="6"/>
+    <rect x="968" y="72" width="44" height="36" rx="6"/>
+    <rect x="1038" y="162" width="44" height="36" rx="6"/>
+    <rect x="908" y="162" width="44" height="36" rx="6"/>
+    <rect x="968" y="242" width="44" height="36" rx="6"/>
+  </g>
+  <g fill="#e3a43c">
+    <circle cx="860" cy="90" r="4"/>
+    <circle cx="990" cy="90" r="4"/>
+    <circle cx="1060" cy="180" r="4"/>
+    <circle cx="930" cy="180" r="4"/>
+    <circle cx="990" cy="260" r="4"/>
+  </g>
+  <text x="70" y="132" font-family="Space Grotesk, Segoe UI, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#efe9df">Gautam Kumar</text>
+  <rect x="72" y="152" width="120" height="4" fill="#e3a43c"/>
+  <text x="70" y="204" font-family="JetBrains Mono, Consolas, monospace" font-size="21" letter-spacing="4" fill="#e3a43c">AI ENGINEERING · BACKEND SYSTEMS · FULL-STACK</text>
+  <text x="70" y="248" font-family="Inter, Segoe UI, Helvetica, sans-serif" font-size="19" fill="#a79e92">Building intelligent systems and reliable software that solve practical problems.</text>
+</svg>
