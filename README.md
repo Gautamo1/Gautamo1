@@ -1,28 +1,47 @@
 ![Gautam Kumar — AI engineering, backend systems, full-stack development](./assets/banner.svg)
 
-I'm a Computer Science student at Chandigarh University (2023–2027) building intelligent systems and reliable software that solve practical problems: RAG pipelines, bounded LLM agents, and typed full-stack applications.
+I'm a Computer Science undergraduate at Chandigarh University, graduating in 2027. I build LLM applications, AI engineering systems and backend services, with an emphasis on retrieval, clear boundaries and tests that show what actually works.
 
-**Portfolio:** [gautamo1.github.io](https://gautamo1.github.io) — case studies, architecture diagrams, testing evidence, and honest limitations for everything below.
+**Portfolio:** [gautamo1.github.io](https://gautamo1.github.io) — case studies, architecture diagrams, testing evidence and stated limitations.
 
-## Selected work
+## Featured project
 
-| [**SignalDesk**](https://github.com/Gautamo1/signaldesk)<br/>Research ops console: sources, findings inbox, structured briefs | [**ElectroHub**](https://github.com/Gautamo1/electrohub)<br/>Electronics discovery: search, filters, side-by-side comparison | [**Claim Verifier**](https://github.com/Gautamo1/Real-Time-Evidence-Based-Claim-Verification-Using-NLP-and-Live-Web-Retrieval)<br/>Live-evidence fact checking: retrieval, semantic filter, NLI verdicts |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/Gautamo1/Gautamo1.github.io/main/public/images/signaldesk.webp" alt="SignalDesk command center dashboard" width="100%"> | <img src="https://raw.githubusercontent.com/Gautamo1/Gautamo1.github.io/main/public/images/electrohub.webp" alt="ElectroHub home page with device search and categories" width="100%"> | <img src="https://raw.githubusercontent.com/Gautamo1/Gautamo1.github.io/main/public/images/claim-verifier.webp" alt="Model comparison chart for the claim verification NLI models" width="100%"> |
+### HackRx6.0 — document Q&A API
 
-Also in the public portfolio:
+**Problem:** answering questions about a specific policy or document should not mean pasting the whole file into a chat window. HackRx6.0 takes a public PDF, DOCX or EML URL and 1–50 questions, then answers from the most relevant passages in that document.
 
-- [**Policy RAG**](https://github.com/Gautamo1/rag_pipeline) — FastAPI RAG over policy documents: BGE embeddings, FAISS hybrid retrieval, SSRF-guarded ingestion.
-- [**Autonomous Software Agent**](https://github.com/Gautamo1/autonomous-software-agent) — LangGraph coding agent with MCP tools and a fail-closed approval gate.
-- [**Multi-Agent Article Generator**](https://github.com/Gautamo1/multi-agent) — LangGraph editorial workflow with capped review loops.
-- [**Car Dealership Inventory**](https://github.com/Gautamo1/car-dealership) — FastAPI + React inventory system with JWT auth and role-based access.
+**How it works:** a FastAPI endpoint checks a Bearer token and a per-token rate limit, downloads the file through an SSRF guard that validates every redirect hop, and hashes the bytes with SHA-256. PostgreSQL caches the FAISS index as native FAISS bytes and the chunk text as JSONB, so the same content is not parsed or embedded twice. On a cache miss, the service extracts text, splits it into overlapping sentence chunks, embeds them with Gemini and builds a FAISS `IndexFlatL2`. Each question is embedded, searched, optionally reranked and answered by Gemini from the top two chunks.
+
+**Verified:** 179 pytest tests pass locally with PostgreSQL; GitHub Actions CI passes on `main` with a PostgreSQL 16 service. Network and Gemini calls are mocked in tests, and live Gemini calls, real-world PDF/DOCX parsing and a public deployment are not verified.
+
+<p align="center">
+  <img src="./assets/hackrx-architecture.svg" alt="HackRx6.0 architecture: API client to FastAPI, guarded download, parser and chunker, Gemini embeddings with FAISS, PostgreSQL cache and Gemini answers" width="100%">
+</p>
+
+`Python` `FastAPI` `PostgreSQL` `FAISS` `Gemini API` `pytest` · [Case study](https://gautamo1.github.io/#/projects/hackrx6) · [Source](https://github.com/Gautamo1/HackRx6.0)
+
+## More projects
+
+2. **[SignalDesk](https://github.com/Gautamo1/signaldesk)** — research operations console for sources, a findings inbox, projects and structured briefs. React 19 and TypeScript on the front end, Express and PostgreSQL on the back end, with a simulated monitoring feed and PostgreSQL integration tests that refuse to run against non-test databases.
+3. **[Multi-Agent Research Workflow](https://github.com/Gautamo1/multi-agent)** — LangGraph editorial workflow where a manager routes work between a researcher, writer, reviewer and editor, with a configurable revision cap, loop termination and a guarded page-fetch tool.
+4. **[Policy RAG Pipeline](https://github.com/Gautamo1/rag_pipeline)** — FastAPI and React service for questions over policy documents, combining BGE embeddings and FAISS with BM25, plus SSRF checks and upload validation. The GPU answer path is not verified in CI.
+5. **[Autonomous Software Agent](https://github.com/Gautamo1/autonomous-software-agent)** — bounded LangGraph coding-agent CLI using local Ollama models and MCP tools. Read-only tools run directly; other tool calls need explicit approval, and step and time limits bound each run.
+6. **[Car Dealership Inventory System](https://github.com/Gautamo1/car-dealership)** — FastAPI, SQLAlchemy and React inventory and purchasing app with JWT auth and customer/admin roles. Public signup only creates customers; admins are provisioned through a CLI.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Gautamo1/Gautamo1.github.io/main/public/images/signaldesk.webp" alt="SignalDesk command center showing sources, a findings chart, priority alerts and an activity timeline" width="88%">
+</p>
+
+Also on the portfolio: [Claim Verifier](https://github.com/Gautamo1/Real-Time-Evidence-Based-Claim-Verification-Using-NLP-and-Live-Web-Retrieval) (live retrieval, Sentence-BERT filtering and DistilBERT NLI) and [ElectroHub](https://github.com/Gautamo1/electrohub) (electronics discovery and comparison with Express and PostgreSQL).
 
 ## Stack
 
-`Python` `FastAPI` `TypeScript` `React` `LangGraph` `FAISS` `PostgreSQL` `Express` `Tailwind CSS` `Ollama` `MCP`
+- **AI and retrieval:** Python, Gemini API, LangGraph, LangChain, FAISS, Sentence-Transformers, BM25, Ollama, MCP
+- **Backend and data:** FastAPI, PostgreSQL, Express, Node.js, SQLAlchemy, JWT, pytest
+- **Frontend and tooling:** React, TypeScript, Tailwind CSS, Vite, Vitest, Git, GitHub Actions
 
-## Elsewhere
+## Connect
 
-[Portfolio](https://gautamo1.github.io) · [LinkedIn](https://linkedin.com/in/dev-gautamkumar) · [Email](mailto:kumargautam802108@gmail.com)
+[Portfolio](https://gautamo1.github.io) · [GitHub](https://github.com/Gautamo1) · [LinkedIn](https://linkedin.com/in/dev-gautamkumar) · [Email](mailto:kumargautam802108@gmail.com)
 
-*Every project is a local demo with CI on its default branch. Each repository README states its scope, what is verified, and what is not.*
+*The portfolio case studies state what is verified, how it was tested and what remains unverified.*
